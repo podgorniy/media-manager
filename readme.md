@@ -1,6 +1,6 @@
 # Demo
 
-https://mm.dmitrypodgorniy.com
+https://mm.podgorniy.net
 
 - login: demo
 - password: 123
